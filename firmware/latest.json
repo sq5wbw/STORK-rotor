@@ -1,0 +1,15 @@
+{
+  "version": "1.0.18",
+  "date": "2026-12-14",
+  "file": "STORK-1.0.18.bin",
+  "size": 0,
+  "md5": "",
+  "notes": [
+    "Firmware updates straight from GitHub",
+    "Settings and updates locked while the rotor moves or Gpredict is in control",
+    "Drive settings protected, with a “Custom” mark",
+    "Approach moves prefer the middle of the cable range",
+    "Smoother dial hands on every computer",
+    "Diagnostics and settings at the top of the tracking log"
+  ]
+}
