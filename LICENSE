@@ -1,21 +1,39 @@
-MIT License
+STORK° Firmware License
 
-Copyright (c) 2026 Kamil
+Copyright (c) 2026 Kamil, SQ5WBW. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This license covers the compiled STORK° firmware (the .bin files in this
+repository), together with the web dashboard built into it and the
+documentation in this repository ("the Firmware").
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Use. You may install and use the Firmware free of charge on STORK° rotors
+   and on rotors you build yourself from STORK° plans.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. Sharing. You may copy and share the Firmware free of charge, as long as it
+   is not modified and this license is included.
+
+3. Restrictions. You may not:
+   a) sell the Firmware, or include it in a product you sell, without written
+      permission from the copyright holder;
+   b) modify, decompile or reverse engineer the Firmware, except as far as the
+      law or the licenses of the third-party components (see point 4) allow;
+   c) remove or change copyright or license notices.
+
+4. Third-party components. The Firmware contains open-source components that
+   have their own licenses, listed in THIRD-PARTY-NOTICES.md. Those licenses
+   apply to those components, and nothing in this license limits the rights
+   they give you. In particular, the components under the GNU Lesser General
+   Public License may be replaced with modified versions; the material needed
+   to rebuild the Firmware with them is available on request (see
+   THIRD-PARTY-NOTICES.md).
+
+5. No warranty. The Firmware is provided "as is", without warranty of any
+   kind, express or implied, including fitness for a particular purpose. You
+   use a rotor and an antenna at your own risk. In no event shall the
+   copyright holder be liable for any claim, damages or other liability
+   arising from the use of the Firmware, to the extent permitted by law.
+
+The source code of the Firmware is not published and is not covered by this
+license.
+
+Questions and permissions: open an issue in this repository.

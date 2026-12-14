@@ -50,7 +50,9 @@ Tip: on your home network, open the dashboard by its IP address and reserve that
 
 ## License
 
-Firmware and dashboard: [MIT](LICENSE).
+- **Firmware:** free to use on STORK° rotors and to share unmodified. The source code is not published. See [LICENSE](LICENSE).
+- **Open-source components** inside the firmware and their licenses are listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+- **Mechanical design, build guide and PCB files** will be available separately.
 
 ---
 

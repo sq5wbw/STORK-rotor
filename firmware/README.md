@@ -7,3 +7,5 @@ Compiled firmware for STORK° will be published in this folder.
 Until then, download the `.bin` file of a release and install it in the dashboard under **Settings → Firmware → Update firmware…**
 
 If an update ever fails, the firmware can always be flashed over USB with the Arduino IDE (board: *ESP32 Dev Module*).
+
+The firmware is free to use under the [STORK° Firmware License](../LICENSE). It includes open-source components listed in [THIRD-PARTY-NOTICES.md](../THIRD-PARTY-NOTICES.md).
