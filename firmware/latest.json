@@ -1,15 +1,15 @@
 {
-  "version": "1.0.18",
+  "version": "1.0.19",
   "date": "2026-12-14",
-  "file": "STORK-1.0.18.bin",
-  "size": 1153216,
-  "md5": "2bf92c83d0e950439096c1e853e1a0c8",
+  "file": "STORK-1.0.19.bin",
+  "size": 1155888,
+  "md5": "94772545ea0cc59c69a5f7a45c674d87",
   "notes": [
-    "Firmware updates straight from GitHub",
-    "Settings and updates locked while the rotor moves or Gpredict is in control",
-    "Drive settings protected, with a “Custom” mark",
-    "Approach moves prefer the middle of the cable range",
-    "Smoother dial hands on every computer",
-    "Diagnostics and settings at the top of the tracking log"
+    "Fixed address for the field hotspot (one tap for iPhone)",
+    "Field guide for working with a phone hotspot",
+    "Clearer header: page link (Live) and STORK° Wi-Fi signal with address",
+    "Dials react only to the grey area, so scrolling on a phone is safe",
+    "Nudge steps 1° / 10° / 15°",
+    "Back buttons, close button and small layout fixes"
   ]
 }
