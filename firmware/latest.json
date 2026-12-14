@@ -2,8 +2,8 @@
   "version": "1.0.18",
   "date": "2026-12-14",
   "file": "STORK-1.0.18.bin",
-  "size": 0,
-  "md5": "",
+  "size": 1153216,
+  "md5": "2bf92c83d0e950439096c1e853e1a0c8",
   "notes": [
     "Firmware updates straight from GitHub",
     "Settings and updates locked while the rotor moves or Gpredict is in control",
