@@ -1,15 +1,16 @@
 {
-  "version": "1.0.19",
-  "date": "2026-12-14",
-  "file": "STORK-1.0.19.bin",
-  "size": 1155888,
-  "md5": "94772545ea0cc59c69a5f7a45c674d87",
+  "version": "1.0.20",
+  "date": "2026-12-15",
+  "file": "STORK-1.0.20.bin",
+  "size": 1157568,
+  "md5": "54b81d95bb0b1bdef51dcfcf18459179",
   "notes": [
-    "Fixed address for the field hotspot (one tap for iPhone)",
-    "Field guide for working with a phone hotspot",
-    "Clearer header: page link (Live) and STORK° Wi-Fi signal with address",
-    "Dials react only to the grey area, so scrolling on a phone is safe",
-    "Nudge steps 1° / 10° / 15°",
-    "Back buttons, close button and small layout fixes"
+    "Emergency handbrake: one tap stops the rotor while an app is in control",
+    "Smooth tracking with apps that send positions rarely (e.g. SkyRoof)",
+    "Target hand in the dial's grey",
+    "Enter confirms fields in Settings",
+    "Show button only while typing a password",
+    "Page behind windows no longer shifts (Windows)",
+    "Tip on finding STORK°'s address in the field"
   ]
 }
