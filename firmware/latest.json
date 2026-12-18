@@ -1,16 +1,14 @@
 {
-  "version": "1.0.20",
-  "date": "2026-12-15",
-  "file": "STORK-1.0.20.bin",
-  "size": 1157568,
-  "md5": "54b81d95bb0b1bdef51dcfcf18459179",
+  "version": "1.0.21",
+  "date": "2026-12-18",
+  "file": "STORK-1.0.21.bin",
+  "size": 1158512,
+  "md5": "28988c92a0b4dd34920db50539baf135",
   "notes": [
-    "Emergency handbrake: one tap stops the rotor while an app is in control",
-    "Smooth tracking with apps that send positions rarely (e.g. SkyRoof)",
-    "Target hand in the dial's grey",
-    "Enter confirms fields in Settings",
-    "Show button only while typing a password",
-    "Page behind windows no longer shifts (Windows)",
-    "Tip on finding STORK°'s address in the field"
+    "Emergency handbrake now brakes smoothly in a fraction of a second",
+    "New start window with four steps and Get started",
+    "Don’t show the start window again on this device (short reminder instead)",
+    "Fields in Settings look like fields",
+    "Enter confirms a field without closing Settings"
   ]
 }
